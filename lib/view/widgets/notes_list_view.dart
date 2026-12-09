@@ -10,7 +10,7 @@ class NotesListView extends StatelessWidget {
       itemCount: 10, // Replace with actual note count
       itemBuilder: (context, index) {
         return Padding(
-          padding: const EdgeInsets.symmetric(vertical: 8),
+          padding: const EdgeInsets.symmetric(vertical: 4),
           child: const NoteItem(),
         );
       },
