@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:note_app/constant.dart';
+
 import 'package:note_app/view/widgets/custom_button.dart';
 
 import 'package:note_app/view/widgets/custom_text_field.dart';

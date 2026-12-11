@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:note_app/view/widgets/custom_app_bar.dart';
-import 'package:note_app/view/widgets/custom_note_item.dart';
+
 import 'package:note_app/view/widgets/notes_list_view.dart';
 
 class NotesViewBody extends StatelessWidget {
