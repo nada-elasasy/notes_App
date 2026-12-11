@@ -13,7 +13,7 @@ class NotesViewBody extends StatelessWidget {
       child: Column(
         children: const [
           SizedBox(height: 50),
-          customAppBar(),
+          customAppBar(title: 'Notes', icon: Icons.search),
 
           Expanded(child: NotesListView()),
         ],
