@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:hive_flutter/hive_flutter.dart';
+import 'package:note_app/constant.dart';
 import 'package:note_app/models/note_model.dart';
 
 part 'add_notes_state.dart';
@@ -7,10 +9,11 @@ part 'add_notes_state.dart';
 class AddNotesCubit extends Cubit<NotesState> {
   AddNotesCubit() : super(AddNotesInitial());
 
-  void addNote(NoteModel note) async {
+  addNote(NoteModel note) async {
     emit(AddNotesLoading());
     try {
-      await note.save();
+      var notesBox = Hive.box<NoteModel>(kNotesBox);
+      await notesBox.add(note);
       emit(AddNotesSuccess());
     } catch (e) {
       emit(AddNotesFailure(e.toString()));
