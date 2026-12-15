@@ -52,7 +52,7 @@ class _AddNoteFormState extends State<AddNoteForm> {
                       title: title!,
                       subtitle: subtitle!,
                       date: DateTime.now().toString(),
-                      color: Colors.black.toARGB32(),
+                      color: Colors.blue.toARGB32(),
                     );
                     BlocProvider.of<AddNotesCubit>(context).addNote(noteModel);
                   } else {

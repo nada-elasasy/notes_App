@@ -9,9 +9,7 @@ class CustomButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
-      onTap: () {
-        // Handle button tap
-      },
+      onTap: onTap,
       child: Container(
         width: MediaQuery.of(context).size.width,
         height: 50,
