@@ -10,8 +10,10 @@ part 'add_notes_state.dart';
 
 class AddNotesCubit extends Cubit<AddNotesState> {
   AddNotesCubit() : super(AddNotesInitial());
-
+  Color color = const Color(0xff4f000b);
   addNote(NoteModel note) async {
+    // ignore: deprecated_member_use
+    note.color = color!.value;
     emit(AddNotesLoading());
     try {
       var notesBox = Hive.box<NoteModel>(kNotesBox);
