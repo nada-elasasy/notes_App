@@ -16,9 +16,7 @@ class AddNoteBottomSheet extends StatelessWidget {
       create: (context) => AddNotesCubit(),
       child: BlocConsumer<AddNotesCubit, AddNotesState>(
         listener: (context, state) {
-          if (state is AddNotesFailure) {
-            print('failure ${state.errorMessage}');
-          }
+          if (state is AddNotesFailure) {}
 
           if (state is AddNotesSuccess) {
             BlocProvider.of<NotesCubit>(context).fetchAllNotes();
