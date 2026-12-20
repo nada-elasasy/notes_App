@@ -12,7 +12,7 @@ A Flutter notes app to create, edit, color and delete notes, with local storage 
 - 🌙 Dark theme with custom Poppins font
 
 ## Screenshots 📸
-<img src="screenshots/notes.png" width="250"> <img src="screenshots/edit.png" width="250">
+<img src="screenshots/Screenshot_1797798617.png" width="250"> <img src="screenshots/Screenshot_1797798635.png" width="250"> <img src="screenshots/Screenshot_1797798642.png" width="250">sss
 
 ## Built With 🛠️
 - Flutter & Dart
